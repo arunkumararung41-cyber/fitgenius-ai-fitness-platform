@@ -1,0 +1,212 @@
+
+.nutrition-card {
+    background: #ffffff;
+    border: 1px solid #e5eee7;
+    border-radius: 14px;
+    padding: 25px;
+    margin-top: 25px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.nutrition-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.nutrition-header h2 {
+    color: #173b2a;
+    font-size: 20px;
+    margin: 0 0 6px;
+}
+
+.nutrition-header p {
+    color: #87958b;
+    font-size: 13px;
+    margin: 0;
+}
+
+.nutrition-icon {
+    background: #dcfce7;
+    color: #15803d;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.calorie-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.calorie-heading {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.calorie-heading h3 {
+    color: #173b2a;
+    font-size: 18px;
+    margin: 0 0 6px;
+}
+
+.calorie-heading p {
+    color: #87958b;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* CIRCULAR PROGRESS */
+
+.calorie-circle {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background: conic-gradient(
+        #22c55e var(--progress),
+        #eaf3ec var(--progress)
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.calorie-circle-inner {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #15803d;
+}
+
+.calorie-circle-inner h2 {
+    color: #173b2a;
+    font-size: 28px;
+    margin: 8px 0 3px;
+}
+
+.calorie-circle-inner p {
+    color: #87958b;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* CALORIE DETAILS */
+
+.calorie-target {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.calorie-target div {
+    display: grid;
+    grid-template-columns: 9px auto;
+    align-items: center;
+    column-gap: 8px;
+    color: #64756a;
+    font-size: 12px;
+}
+
+.calorie-target strong {
+    grid-column: 2;
+    color: #173b2a;
+    font-size: 13px;
+}
+
+.target-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    grid-row: span 2;
+}
+
+.consumed-dot {
+    background: #22c55e;
+}
+
+.remaining-dot {
+    background: #d1e8d6;
+}
+
+.calorie-goal {
+    color: #15803d;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 18px;
+}
+
+
+.macro-section {
+    margin-top: 30px;
+}
+
+.macro-section h3 {
+    color: #173b2a;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.macro-item {
+    margin-bottom: 20px;
+}
+
+.macro-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    color: #64756a;
+    font-size: 13px;
+}
+
+.macro-name {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #15803d;
+    font-weight: 600;
+}
+
+.macro-progress {
+    height: 8px;
+}
+
+.macro-progress-fill {
+    height: 100%;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.macro-progress-fill.protein {
+    background: #22c55e;
+}
+
+.macro-progress-fill.carbs {
+    background: #84cc16;
+}
+
+.macro-progress-fill.fats {
+    background: #16a34a;
+}
+
+@media (max-width: 480px) {
+    .nutrition-card {
+        padding: 18px;
+    }
+
+    .calorie-info h3 {
+        font-size: 19px;
+    }
+}

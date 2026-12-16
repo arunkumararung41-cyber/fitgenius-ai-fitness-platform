@@ -1,0 +1,83 @@
+
+.dashboard-topbar {
+    height: 80px;
+    background: #ffffff;
+    border-bottom: 1px solid #e5eee7;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 35px;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.topbar-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #f6fbf7;
+    padding: 12px 16px;
+    border-radius: 10px;
+    width: 300px;
+    color: #64756a;
+}
+
+.topbar-search input {
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+    font-size: 14px;
+    color: #173b2a;
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.notification-button {
+    position: relative;
+    border: none;
+    background: #f0fdf4;
+    color: #15803d;
+    padding: 11px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.notification-dot {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    height: 7px;
+    width: 7px;
+    background: #ef4444;
+    border-radius: 50%;
+}
+
+.topbar-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile-avatar {
+    color: #15803d;
+    display: flex;
+}
+
+.profile-info h4 {
+    margin: 0;
+    font-size: 14px;
+    color: #173b2a;
+    text-transform: capitalize;
+}
+
+.profile-info p {
+    margin: 4px 0 0;
+    font-size: 12px;
+    color: #87958b;
+}

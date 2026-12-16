@@ -1,0 +1,277 @@
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 570px;
+    padding: 65px 7%;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 45px;
+    background: linear-gradient(120deg, #a7eabb, #b4e9be);
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* LEFT CONTENT */
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 19px;
+    border-radius: 30px;
+    background: #b2f5c9;
+    color: #15803d;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.hero-content h1 {
+    font-size: clamp(38px, 4vw, 56px);
+    line-height: 1.16;
+    font-weight: 800;
+    letter-spacing: -1.8px;
+    color: #172b22;
+    margin: 25px 0;
+}
+
+.hero-content h1 span {
+    color: #16a34a;
+}
+
+.hero-content p {
+    color: #64748b;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.hero-primary,
+.hero-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 25px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.hero-primary {
+    background: #16a34a;
+    color: white;
+}
+
+.hero-primary:hover {
+    background: #15803d;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(22, 163, 74, 0.2);
+}
+
+.hero-secondary {
+    border: 1.5px solid #16a34a;
+    color: #15803d;
+}
+
+.hero-secondary:hover {
+    background: #dcfce7;
+}
+
+/* HIGHLIGHTS */
+
+.hero-highlights {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 42px;
+}
+
+.hero-highlights div {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #475569;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.hero-highlights svg {
+    color: #16a34a;
+    width: 22px;
+    height: 22px;
+}
+
+/* RIGHT IMAGE */
+
+.hero-image {
+    position: relative;
+    width: 100%;
+    height: 460px;
+    border-radius: 24px;
+    overflow: hidden;
+    background: #b3f8c6;
+}
+
+.hero-image img {
+    width: 135%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: right center;
+    display: block;
+    transform: translateX(-18%);
+}
+
+/* FLOATING CARDS */
+
+.floating-card {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 16px 20px;
+    background: hsla(0, 0%, 100%, 0.96);
+    border-radius: 13px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+    z-index: 2;
+}
+
+.floating-card span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.floating-card strong {
+    color: #16a34a;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.floating-card small {
+    color: #15803d;
+    font-size: 12px;
+}
+
+.bmi-card {
+    top: 12%;
+    left: 4%;
+}
+
+.calorie-card {
+    bottom: 12%;
+    left: 4%;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .hero {
+        grid-template-columns: 1fr 1fr;
+        padding: 50px 5%;
+        gap: 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-image {
+        height: 400px;
+    }
+
+    .hero-highlights {
+        gap: 15px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 45px 6%;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .hero-content {
+        margin: auto;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+        letter-spacing: -1px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .hero-buttons,
+    .hero-highlights {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 550px;
+        height: 350px;
+        margin: auto;
+    }
+
+    .hero-image img {
+        width: 125%;
+        transform: translateX(-15%);
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-primary,
+    .hero-secondary {
+        width: 100%;
+    }
+
+    .hero-image {
+        height: 280px;
+    }
+
+    .hero-highlights {
+        gap: 15px;
+    }
+
+    .floating-card {
+        padding: 10px 12px;
+    }
+
+    .floating-card strong {
+        font-size: 16px;
+    }
+}
